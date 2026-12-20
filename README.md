@@ -4,12 +4,13 @@ A field agent can log a shop visit without signal, close the app and find the vi
 
 **Android · Flutter · MVC · Provider · SQLite**
 
+[**Watch screen recording**](https://drive.google.com/file/d/1ZL7aTw83_Rd4ucEiGvhywO8nt_32c2hK/view?usp=sharing) · Google Drive
+
 ## How to run it
 
 1. Install Flutter and the Android SDK. Start an Android emulator or connect a phone with USB debugging enabled. I tested with Flutter 3.47.9, Dart 3.13.7 and an Android 15 emulator.
-2. Extract the project if you received a ZIP. Open a terminal in the folder containing `pubspec.yaml`. Run these commands with internet available for the first dependency download.
+2. Download Repo from github. Open a terminal in the folder containing `pubspec.yaml`. Run these commands with internet available for the first dependency download.
 
-Screen recording Link : https://drive.google.com/file/d/1ZL7aTw83_Rd4ucEiGvhywO8nt_32c2hK/view?usp=sharing
 
 ```sh
 flutter doctor
